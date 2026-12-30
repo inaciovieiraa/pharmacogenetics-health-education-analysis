@@ -11,16 +11,19 @@
 
 ## ⌛ Status do Projeto & Ciclos Analíticos
 
-### Ciclo 2026/2 (Em Andamento)
-> **Enfermagem 2026/2 ⏳**
-> *Coleta pré-intervenção, Grupo de Discussão (GD) e coleta pós-intervenção concluídas. Dados em fase de tratamento e análise (ETL pendente).*
->
+### Em Andamento
 > **Farmácia 2026/2 ⏳**
-> *Coleta de linha de base (pré-intervenção) finalizada. Aguardando intervenção completa (Aula + GD) e coleta pós-intervenção para gerar a análise comparativa final.*
+> *Coleta pré-intervenção, intervenção completa (Aula + GD) e coleta pós-intervenção finalizadas. Etapa pendente: tratamento dos dados (ETL), análise comparativa e geração dos gráficos em R.*
 
-### Ciclo 2026/1 (Concluído)
+### Concluídos
+> **Enfermagem 2026 (Consolidado: 2026/1 + 2026/2) ✅**
+> *Análise consolidada das duas turmas de 2026 finalizada, reunindo os comparativos pré e pós-intervenção e os casos clínicos em uma visão anual unificada.*
+>
+> **Enfermagem 2026/2 ✅**
+> *Coleta pré-intervenção, Grupo de Discussão (GD), coleta pós-intervenção, tratamento em R (ETL) e análise comparativa finalizados.*
+>
 > **Enfermagem 2026/1 ✅**
-> *Aplicação do questionário pré-intervenção, Grupo de Discussão (GD), coleta pós-intervenção e análise comparativa finalizadas com sucesso.*
+> *Aplicação do questionário pré-intervenção, Grupo de Discussão (GD), coleta pós-intervenção e análise comparativa finalizados.*
 >
 > **Biomedicina 2026/1 ✅**
 > *Coleta pré e pós-intervenção concluídas. Intervenção realizada apenas com Aula Teórica Expositiva (sem GD), atuando como grupo controle metodológico para as demais turmas.*
@@ -43,6 +46,7 @@ A análise consolidada reuniu os dados das turmas de Enfermagem dos dois semestr
 
 - **Avanço na Compreensão da Segurança Medicamentosa:** A concordância com o mito da dose padrão recomendada em bula (respostas 4–5) diminuiu de **85,7%** para **39,6%**, enquanto a discordância (respostas 1–2) aumentou de **10,7%** para **58,3%**.
 - **Maior Reconhecimento da Participação Multiprofissional:** A discordância com a ideia de que a enfermagem não teria responsabilidade na investigação de riscos farmacogenéticos aumentou de **75,0%** para **81,3%**, embora a resposta 5 tenha subido de **7,1%** para **14,6%** no pós-intervenção.
+- **Valorização do Histórico Familiar (Q3):** Na questão sobre a utilidade complementar da anamnese frente ao teste de DNA (**n = 47** válidos no pós por 1 não resposta em 2026/2), a discordância com a afirmação incorreta (respostas 1–2) subiu de **78,6%** para **85,1%**, enquanto a concordância (4–5) caiu de **12,5%** para **8,5%** e a neutralidade (3) passou de **8,9%** para **6,4%** — evolução discreta, esperada pela base prévia já elevada.
 - **Compreensão dos Mecanismos de Reações Adversas:** A discordância com a associação entre reações medicamentosas intensas e alergias aumentou de **33,9%** para **62,5%**. Também foi observado aumento da discordância com a ideia de que reações adversas graves seriam inevitáveis, passando de **80,4%** para **89,6%**.
 - **Conhecimento Conceitual Consolidado:** A questão sobre o conceito fundamental de farmacogenética apresentou **100%** de acertos tanto no pré (**56/56**) quanto no pós-intervenção (**48/48**), demonstrando familiaridade prévia com a definição (efeito teto, sem margem para medir ganho adicional).
 - **Retenção e Aplicação Clínica:** Nos casos práticos apresentados exclusivamente no pós-intervenção, **91,7%** (**44/48**) dos estudantes identificaram corretamente o risco de toxicidade relacionado ao metabolismo ultrarrápido da codeína pelo `CYP2D6`, enquanto **95,8%** (**46/48**) reconheceram a conduta adequada diante da deficiência de `TPMT`.
@@ -58,7 +62,7 @@ A análise consolidada reuniu os dados das turmas de Enfermagem dos dois semestr
 
 De maneira geral, os resultados consolidados demonstram uma evolução favorável na compreensão de diferentes aspectos da farmacogenética, especialmente na segurança medicamentosa, na identificação de riscos individuais e na aplicação de conhecimentos a situações clínicas. Entretanto, as diferenças entre os semestres e a permanência de algumas concepções equivocadas reforçam a importância de estratégias educativas contínuas e do aprofundamento da farmacogenética na formação dos profissionais de saúde.
 
-> **Nota metodológica:** As questões 1 a 6 permitiram a comparação entre pré e pós-intervenção (com **n = 47** respostas válidas na Q3 do pós por 1 não resposta em 2026/2). O menor tamanho amostral de 2026/2 reflete o número reduzido de alunos matriculados na turma, e não menor adesão. A evolução não foi uniforme entre os semestres — houve ajustes no formato do GD em 2026/2, persistência parcial do mito na Q1 e aumento pontual da resposta 5 na Q2 (em ambos os semestres) e na Q4 (em 2026/2), compatível com possível leitura invertida da escala Likert em enunciados negativos. As questões 7 e 8 foram aplicadas exclusivamente no pós-intervenção e representam indicadores de aplicação prática do conhecimento, não medidas diretas de evolução entre os dois momentos.
+> **Nota metodológica:** As questões 1 a 5 utilizaram escala Likert de 1 (*discordo totalmente*) a 5 (*concordo totalmente*) com afirmações propositalmente incorretas — portanto, respostas 1–2 indicam compreensão adequada e redução de 4–5 indica melhora. As questões 1 a 6 permitiram a comparação entre pré e pós-intervenção (com **n = 47** respostas válidas na Q3 do pós por 1 não resposta em 2026/2). O menor tamanho amostral de 2026/2 reflete o número reduzido de alunos matriculados na turma, e não menor adesão. A evolução não foi uniforme entre os semestres — houve ajustes no formato do GD em 2026/2, persistência parcial do mito na Q1 e aumento pontual da resposta 5 na Q2 (em ambos os semestres) e na Q4 (em 2026/2), compatível com possível leitura invertida da escala Likert em enunciados negativos. As questões 7 e 8 foram aplicadas exclusivamente no pós-intervenção e representam indicadores de aplicação prática do conhecimento, não medidas diretas de evolução entre os dois momentos.
 
 <details>
 <summary><b>📂 Ver resultados e gráficos individuais por semestre (2026/1 e 2026/2)</b></summary>
@@ -102,16 +106,16 @@ Na turma de Enfermagem de 2026/2, a intervenção educativa também foi realizad
 </details>
 
 ## 🏆 Principais Resultados (Data Insights - Biomedicina 2026/1)
-Na turma de biomedicina, a intervenção foi realizada exclusivamente através de uma **Aula Teórica** sobre farmacogenética, sem a aplicação do Grupo de Discussão (GD) prático. Os dados demonstraram que a base expositiva isolada já possui um impacto estatístico significativo na correção de erros conceituais (Grupo Controle):
+Na turma de Biomedicina, a intervenção foi realizada exclusivamente através de uma **Aula Teórica** sobre farmacogenética, sem a aplicação do Grupo de Discussão (GD) prático. Os dados demonstraram que a base expositiva isolada já possui um impacto estatístico significativo na correção de erros conceituais (Grupo Controle):
 
-* **O Fim do "Muro da Prudência":** Na baseline, **38.9%** da turma de Biomedicina optou pelo nível "Neutro" quando questionada se intoxicações seriam sempre alergias. Após a aula teórica, a indecisão despencou para **0%**, com a grande maioria (**70.6%**) assumindo a discordância total.
- ![Alergia ou Metabolismo](./plots/biomedicina/pos/04_alergia_ou_metabolismo.png)
+- **O Fim do "Muro da Prudência":** Na baseline, **38,9%** da turma de Biomedicina optou pelo nível "Neutro" quando questionada se intoxicações seriam sempre alergias. Após a aula teórica, a indecisão despencou para **0%**, com a grande maioria (**70,6%**) assumindo a discordância total.
+  ![Alergia ou Metabolismo](./plots/biomedicina/pos/04_alergia_ou_metabolismo.png)
 
-* **Pulverização do Mito da Bula:** A confiança no senso comum de que a "dose padrão salva a todos" foi erradicada. A turma saltou de respostas pulverizadas para um bloco sólido de **82.4%** de discordância total no pós-intervenção.
+- **Pulverização do Mito da Bula:** A confiança no senso comum de que a "dose padrão salva a todos" foi erradicada. A turma saltou de respostas pulverizadas para um bloco sólido de **82,4%** de discordância total no pós-intervenção.
   ![Mito da Bula](./plots/biomedicina/pos/01_mito_bula.png)
-  
-* **Empoderamento Profissional:** A discordância total de que os riscos genéticos são de responsabilidade "exclusiva da equipe médica" saltou de **72.2%** para **94.1%**, consolidando a compreensão do biomédico sobre a importância da sua responsabilidade técnica nos laudos.
-   ![Papel do Biomédico](./plots/biomedicina/pos/02_responsabilidade_biomedicina.png)
+
+- **Empoderamento Profissional:** A discordância total de que os riscos genéticos são de responsabilidade "exclusiva da equipe médica" saltou de **72,2%** para **94,1%**, consolidando a compreensão do biomédico sobre a importância da sua responsabilidade técnica nos laudos.
+  ![Papel do Biomédico](./plots/biomedicina/pos/02_responsabilidade_biomedicina.png)
 
 ## 🛠️ Tech Stack e Ferramentas
 Este projeto utiliza programação estatística orientada a dados para extrair insights diretamente das bases de respostas:
@@ -124,25 +128,26 @@ Este projeto utiliza programação estatística orientada a dados para extrair i
 1. **Revisão Bibliográfica:** Análise de literatura para identificação de lacunas genéticas.
 2. **Coleta de Baseline (Pré):** Questionário estruturado antes da intervenção.
 3. **Intervenção Educativa:** Aula expositiva abordando fundamentos de farmacogenética.
-4. **Aplicação Prática (GD):** Sessões de Grupos de Discussão voltadas a casos clínicos (aplicado em Enfermagem e programado para Farmácia; omitido em Biomedicina como grupo controle de método).
-5. **Coleta de Validação (Pós):** Novo questionário para pareamento e medição de impacto.
+4. **Aplicação Prática (GD):** Sessões de Grupos de Discussão voltadas a casos clínicos (aplicado em Enfermagem e Farmácia; omitido em Biomedicina como grupo controle de método).
+5. **Coleta de Validação (Pós):** Novo questionário anônimo para comparação pré e pós-intervenção e medição de impacto.
 6. **Análise Estatística em R:** Scripts para limpar (ETL), cruzar dados e modelar visualizações comparativas das turmas.
 
 ## 🧱 Estrutura do Repositório
 * [**`/docs`**](./docs): Revisão bibliográfica, recortes de artigos e planejamento das intervenções.
-* [**`/data`**](./data): Bases de dados anonimizadas em `.csv` separadas por curso.
+* [**`/data`**](./data): Bases de dados anonimizadas em `.csv` organizadas por curso, ciclo e versão consolidada.
 * [**`/scripts`**](./scripts): Código completo em `R` contendo o pipeline unificado de ETL e geração de gráficos.
-* [**`/plots`**](./plots): Gráficos exportados em alta resolução, organizados pelas fases da pesquisa.
+* [**`/plots`**](./plots): Gráficos exportados em alta resolução, organizados por curso, ciclo (`2026_1`, `2026_2`, `2026_geral`) e fase (`pre`, `pos`).
 
 ## ▶️ Reprodutibilidade e Execução
 Este projeto foi desenhado utilizando boas práticas de *pathing* relativo no RStudio. Para rodar o pipeline analítico localmente:
 
 1. Realize o clone ou o download (ZIP) da estrutura completa do repositório para garantir que a hierarquia das subpastas fique preservada.
 2. Abra o RStudio via `File > New Project > Existing Directory` na raiz da pasta descompactada.
-3. Abra qualquer script contido na pasta `/scripts` (ex: `01_analise_enfermagem_2026_1.R`).
-4. Execute o código (`Ctrl + A` e `Run`). O pipeline R irá acessar autonomamente os arquivos na pasta `/data`, realizar todo o tratamento estatístico e salvar os novos gráficos diretamente na pasta `/plots`.
+3. Abra o script desejado na pasta `/scripts` (ex: `02_pos_enfermagem.R` para os comparativos pré/pós da Enfermagem, ou `01_pre_enfermagem.R` para a linha de base).
+4. Confira os caminhos de entrada e saída no **Painel de Controle** no topo do script (para alternar entre `2026_1`, `2026_2` e a base consolidada `2026`).
+5. Execute o código (`Ctrl + A` e `Run`). O pipeline em R acessará os arquivos em `/data` e salvará os gráficos diretamente na subpasta correspondente em `/plots`.
 
-> **Escalabilidade Analítica:** O código foi projetado de forma modular. Para analisar um novo semestre, basta adicionar a nova base `.csv` correspondente em `/data` e adaptar as variáveis de entrada no script, preservando toda a lógica do tratamento.
+> **Escalabilidade Analítica:** O código foi projetado de forma modular. Para analisar um novo semestre, basta adicionar a nova base `.csv` em `/data` e atualizar as variáveis de entrada no Painel de Controle, preservando toda a lógica de tratamento e visualização.
 
 ---
 *Projeto de Extensão em Farmacogenética - Universidade Federal de Minas Gerais (UFMG)*
