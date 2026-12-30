@@ -1,15 +1,16 @@
 library(tidyverse)
 
 # === PAINEL DE CONTROLE ===
-# Altere os nomes dos arquivos .csv e a pasta de destino dos plots para o semestre correspondente.
-arquivo_pre <- "data/pre_enfermagem.csv"
-arquivo_pos <- "data/pos_enfermagem.csv"
-diretorio_plots <- "plots/02_resultados_finais/"
+# Troque "2026_2" por "2026_1" (ou outro semestre) nos 3 caminhos abaixo.
+arquivo_pre <- "data/pre_enfermagem_2026_2.csv"
+arquivo_pos <- "data/pos_enfermagem_2026_2.csv"
+diretorio_plots <- "plots/enfermagem/2026_2/pos/"
+dir.create(diretorio_plots, recursive = TRUE, showWarnings = FALSE)
 # ==========================
 
 # 1. Coletando dados dos questionários Pré e Pós-Intervenção:
-dadospre_sujos <- read.csv(arquivo_pre)
-dadospos_sujos <- read.csv(arquivo_pos)
+dadospre_sujos <- read.csv(arquivo_pre, na.strings = c("", "NA"))
+dadospos_sujos <- read.csv(arquivo_pos, na.strings = c("", "NA"))
 
 # 2. Limpeza dos dados pré:
 dadospre <- dadospre_sujos %>% 
@@ -23,7 +24,7 @@ dadospre <- dadospre_sujos %>%
   ) %>% 
   mutate(fase = "Pré") 
 
-# 3. Limpea dos dados pós:
+# 3. Limpeza dos dados pós:
 dadospos <- dadospos_sujos %>% 
   rename(
     q1_bula = 2,
@@ -42,6 +43,7 @@ dadospos <- dadospos_sujos %>%
 # 4. Unindo os dois e preparando os dados da questão 1:
 dados_completos <- bind_rows(dadospre, dadospos)
 resumo_q1_comp <- dados_completos %>%
+  filter(!is.na(q1_bula)) %>%
   mutate(fase = factor(fase, levels = c("Pré", "Pós"))) %>% 
   group_by(fase, q1_bula) %>%
   count() %>%
@@ -52,7 +54,6 @@ resumo_q1_comp <- dados_completos %>%
 ggplot(resumo_q1_comp, aes(x = as.factor(q1_bula), y = porcentagem, fill = fase)) +
   geom_col(position = position_dodge(preserve = "single")) + 
   scale_fill_manual(values = c("Pré" = "darkred", "Pós" = "darkgreen")) +
-  
   theme_minimal() +
   labs(
     x = "NÍVEL DE CONCORDÂNCIA",
@@ -72,6 +73,7 @@ ggsave(paste0(diretorio_plots, "01_mito_bula.png"), width = 8, height = 5.5, dpi
 
 # 6. Preparando dados e gerando o Gráfico da questão 2:
 resumo_q2_comp <- dados_completos %>%
+  filter(!is.na(q2_medico)) %>%
   mutate(fase = factor(fase, levels = c("Pré", "Pós"))) %>% 
   group_by(fase, q2_medico) %>%
   count() %>%
@@ -81,7 +83,6 @@ resumo_q2_comp <- dados_completos %>%
 ggplot(resumo_q2_comp, aes(x = as.factor(q2_medico), y = porcentagem, fill = fase)) +
   geom_col(position = position_dodge(preserve = "single")) + 
   scale_fill_manual(values = c("Pré" = "darkred", "Pós" = "darkgreen")) +
-  
   theme_minimal() +
   labs(
     x = "NÍVEL DE CONCORDÂNCIA",
@@ -101,6 +102,7 @@ ggsave(paste0(diretorio_plots, "02_responsabilidade_enfermagem.png"), width = 8,
 
 # 7. Preparando dados e gerando o Gráfico da questão 3:
 resumo_q3_comp <- dados_completos %>%
+  filter(!is.na(q3_dna)) %>%
   mutate(fase = factor(fase, levels = c("Pré", "Pós"))) %>% 
   group_by(fase, q3_dna) %>%
   count() %>%
@@ -110,7 +112,6 @@ resumo_q3_comp <- dados_completos %>%
 ggplot(resumo_q3_comp, aes(x = as.factor(q3_dna), y = porcentagem, fill = fase)) +
   geom_col(position = position_dodge(preserve = "single")) + 
   scale_fill_manual(values = c("Pré" = "darkred", "Pós" = "darkgreen")) +
-  
   theme_minimal() +
   labs(
     x = "NÍVEL DE CONCORDÂNCIA",
@@ -130,6 +131,7 @@ ggsave(paste0(diretorio_plots, "03_valor_anamnese.png"), width = 8, height = 5.5
 
 # 8. Preparando dados e gerando o Gráfico da questão 4:
 resumo_q4_comp <- dados_completos %>%
+  filter(!is.na(q4_alergia)) %>%
   mutate(fase = factor(fase, levels = c("Pré", "Pós"))) %>% 
   group_by(fase, q4_alergia) %>%
   count() %>%
@@ -139,7 +141,6 @@ resumo_q4_comp <- dados_completos %>%
 ggplot(resumo_q4_comp, aes(x = as.factor(q4_alergia), y = porcentagem, fill = fase)) +
   geom_col(position = position_dodge(preserve = "single")) + 
   scale_fill_manual(values = c("Pré" = "darkred", "Pós" = "darkgreen")) +
-  
   theme_minimal() +
   labs(
     x = "NÍVEL DE CONCORDÂNCIA",
@@ -159,6 +160,7 @@ ggsave(paste0(diretorio_plots, "04_alergia_ou_metabolismo.png"), width = 8, heig
 
 # 9. Preparando dados e gerando o Gráfico da questão 5:
 resumo_q5_comp <- dados_completos %>%
+  filter(!is.na(q5_azar)) %>%
   mutate(fase = factor(fase, levels = c("Pré", "Pós"))) %>% 
   group_by(fase, q5_azar) %>%
   count() %>%
@@ -168,7 +170,6 @@ resumo_q5_comp <- dados_completos %>%
 ggplot(resumo_q5_comp, aes(x = as.factor(q5_azar), y = porcentagem, fill = fase)) +
   geom_col(position = position_dodge(preserve = "single")) + 
   scale_fill_manual(values = c("Pré" = "darkred", "Pós" = "darkgreen")) +
-  
   theme_minimal() +
   labs(
     x = "NÍVEL DE CONCORDÂNCIA",
@@ -188,6 +189,7 @@ ggsave(paste0(diretorio_plots, "05_azar_ou_genetica.png"), width = 8, height = 5
 
 # 10. Preparando dados e gerando o Gráfico da questão 6:
 resumo_q6_comp <- dados_completos %>%
+  filter(!is.na(q6_conceito)) %>%
   mutate(fase = factor(fase, levels = c("Pré", "Pós"))) %>% 
   group_by(fase, q6_conceito) %>%
   count() %>%
@@ -197,10 +199,9 @@ resumo_q6_comp <- dados_completos %>%
 ggplot(resumo_q6_comp, aes(x = as.factor(q6_conceito), y = porcentagem, fill = fase)) +
   geom_col(position = position_dodge(preserve = "single")) + 
   scale_fill_manual(values = c("Pré" = "darkred", "Pós" = "darkgreen")) +
-  
   theme_minimal() +
   labs(
-    x = "NÍVEL DE CONCORDÂNCIA",
+    x = "",
     y = "PORCENTAGEM DE ALUNOS (%)",
     title = "O QUE A FARMACOGENÉTICA ESTUDA?",
     subtitle = "A farmacogenética estuda principalmente:",
@@ -215,15 +216,17 @@ ggplot(resumo_q6_comp, aes(x = as.factor(q6_conceito), y = porcentagem, fill = f
 
 ggsave(paste0(diretorio_plots, "06_escopo_estudo.png"), width = 9, height = 6, dpi = 300)
 
-# 11. Gráficos para questões exclusívas do formulário Pós:
+# 11. Gráficos para questões exclusivas do formulário Pós:
 
 # 11.1: Questão da codeína:
 resumo_q8_pos <- dadospos %>%
+  filter(!is.na(q8_codeina)) %>%
   count(q8_codeina) %>%
   mutate(porcentagem = n / sum(n) * 100)
 
 ggplot(resumo_q8_pos, aes(x = as.factor(q8_codeina), y = porcentagem)) +
   geom_col(fill = "darkgreen") + 
+  scale_x_discrete(labels = function(x) str_wrap(x, width = 30)) +
   theme_minimal() +
   labs(
     x = "RESPOSTA DOS ALUNOS",
@@ -237,16 +240,22 @@ ggplot(resumo_q8_pos, aes(x = as.factor(q8_codeina), y = porcentagem)) +
             fontface = "bold") +
   scale_y_continuous(expand = expansion(mult = c(0, 0.2))) 
 
-ggsave(paste0(diretorio_plots, "07_pos_caso_codeina.png"), width = 8, height = 5, dpi = 300)
+ggsave(paste0(diretorio_plots, "07_pos_caso_codeina.png"), width = 8, height = 5.5, dpi = 300)
 
 # 11.2: Questão da TPMT:
 resumo_q9_pos <- dadospos %>%
+  filter(!is.na(q9_tpmt)) %>%
   count(q9_tpmt) %>%
   mutate(porcentagem = n / sum(n) * 100)
 
 ggplot(resumo_q9_pos, aes(x = as.factor(q9_tpmt), y = porcentagem)) +
   geom_col(fill = "darkgreen") + 
+  scale_x_discrete(labels = function(x) str_wrap(x, width = 35)) +
   theme_minimal() +
+  theme(
+    plot.title.position = "plot",
+    plot.margin = margin(10, 20, 10, 10)
+  ) +
   labs(
     x = "", 
     y = "PORCENTAGEM DOS ALUNOS (%)",
@@ -257,7 +266,7 @@ ggplot(resumo_q9_pos, aes(x = as.factor(q9_tpmt), y = porcentagem)) +
             hjust = -0.2, 
             size = 4.5, 
             fontface = "bold") +
-  scale_y_continuous(expand = expansion(mult = c(0, 0.2))) +
+  scale_y_continuous(breaks = seq(0, 100, 25), expand = expansion(mult = c(0, 0.2))) +
   coord_flip()
 
 ggsave(paste0(diretorio_plots, "08_pos_caso_tpmt.png"), width = 9, height = 5, dpi = 300)
