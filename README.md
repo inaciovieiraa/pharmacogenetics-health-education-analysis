@@ -37,20 +37,69 @@ Estudos recentes apontam que a defasagem no ensino de medicina de precisão não
 
 > *Fonte: Análise bibliográfica estruturada de 17 artigos científicos ([ver pasta /docs](./docs)).*
 
-## 🏆 Principais Resultados (Data Insights - Enfermagem 2026/1)
-A extração e análise dos dados após a intervenção educacional completa (Aula + GD) revelaram uma quebra clara de mitos do senso comum e alta retenção de condutas clínicas de segurança:
+## 🏆 Principais Resultados (Data Insights - Enfermagem 2026 | Consolidado)
 
-* **Quebra do Mito da Bula:** A concordância total de que "seguir rigorosamente a bula evita intoxicação" caiu drasticamente, dando lugar a uma discordância de **48.3%** no pós-intervenção.
-![Mito da Bula](./plots/enfermagem/pos/01_mito_bula.png)
+A análise consolidada reuniu os dados das turmas de Enfermagem dos dois semestres de 2026 (**2026/1 + 2026/2**; **N pré = 56** e **N pós = 48**, com **n = 47** válidos na Q3 por 1 não resposta em 2026/2), permitindo uma visão ampliada dos resultados e das principais tendências observadas após as intervenções educativas (Aula + Grupo de Discussão).
 
-* **Mudança de Paradigma (Alergia vs. Metabolismo):** A visão inicial de que reações severas na primeira dose são sempre "alergias" foi revertida, com a maioria da turma passando a discordar dessa premissa após a intervenção educacional.
-![Alergia ou Metabolismo](./plots/enfermagem/pos/04_alergia_ou_metabolismo.png)
+- **Avanço na Compreensão da Segurança Medicamentosa:** A concordância com o mito da dose padrão recomendada em bula (respostas 4–5) diminuiu de **85,7%** para **39,6%**, enquanto a discordância (respostas 1–2) aumentou de **10,7%** para **58,3%**.
+- **Maior Reconhecimento da Participação Multiprofissional:** A discordância com a ideia de que a enfermagem não teria responsabilidade na investigação de riscos farmacogenéticos aumentou de **75,0%** para **81,3%**, embora a resposta 5 tenha subido de **7,1%** para **14,6%** no pós-intervenção.
+- **Compreensão dos Mecanismos de Reações Adversas:** A discordância com a associação entre reações medicamentosas intensas e alergias aumentou de **33,9%** para **62,5%**. Também foi observado aumento da discordância com a ideia de que reações adversas graves seriam inevitáveis, passando de **80,4%** para **89,6%**.
+- **Conhecimento Conceitual Consolidado:** A questão sobre o conceito fundamental de farmacogenética apresentou **100%** de acertos tanto no pré (**56/56**) quanto no pós-intervenção (**48/48**), demonstrando familiaridade prévia com a definição (efeito teto, sem margem para medir ganho adicional).
+- **Retenção e Aplicação Clínica:** Nos casos práticos apresentados exclusivamente no pós-intervenção, **91,7%** (**44/48**) dos estudantes identificaram corretamente o risco de toxicidade relacionado ao metabolismo ultrarrápido da codeína pelo `CYP2D6`, enquanto **95,8%** (**46/48**) reconheceram a conduta adequada diante da deficiência de `TPMT`.
 
-* **Retenção Clínica Prática:** **100%** dos alunos identificaram corretamente o risco letal de overdose no caso prático de metabolismo ultrarrápido da Codeína (CYP2D6), e **93.1%** acertaram a conduta de redução drástica de dose no caso da TPMT.
 <p>
-  <img src="./plots/enfermagem/pos/07_pos_caso_codeina.png" width="45%" />
-  <img src="./plots/enfermagem/pos/08_pos_caso_tpmt.png" width="45%" />
+  <img src="./plots/enfermagem/2026_geral/pos/01_mito_bula.png" width="45%" />
+  <img src="./plots/enfermagem/2026_geral/pos/04_alergia_ou_metabolismo.png" width="45%" />
 </p>
+<p>
+  <img src="./plots/enfermagem/2026_geral/pos/07_pos_caso_codeina.png" width="45%" />
+  <img src="./plots/enfermagem/2026_geral/pos/08_pos_caso_tpmt.png" width="45%" />
+</p>
+
+De maneira geral, os resultados consolidados demonstram uma evolução favorável na compreensão de diferentes aspectos da farmacogenética, especialmente na segurança medicamentosa, na identificação de riscos individuais e na aplicação de conhecimentos a situações clínicas. Entretanto, as diferenças entre os semestres e a permanência de algumas concepções equivocadas reforçam a importância de estratégias educativas contínuas e do aprofundamento da farmacogenética na formação dos profissionais de saúde.
+
+> **Nota metodológica:** As questões 1 a 6 permitiram a comparação entre pré e pós-intervenção (com **n = 47** respostas válidas na Q3 do pós por 1 não resposta em 2026/2). O menor tamanho amostral de 2026/2 reflete o número reduzido de alunos matriculados na turma, e não menor adesão. A evolução não foi uniforme entre os semestres — houve ajustes no formato do GD em 2026/2, persistência parcial do mito na Q1 e aumento pontual da resposta 5 na Q2 (em ambos os semestres) e na Q4 (em 2026/2), compatível com possível leitura invertida da escala Likert em enunciados negativos. As questões 7 e 8 foram aplicadas exclusivamente no pós-intervenção e representam indicadores de aplicação prática do conhecimento, não medidas diretas de evolução entre os dois momentos.
+
+<details>
+<summary><b>📂 Ver resultados e gráficos individuais por semestre (2026/1 e 2026/2)</b></summary>
+
+### Enfermagem 2026/1 (`n pré = 34 | n pós = 29`)
+
+A análise dos dados da turma de Enfermagem de 2026/1, após a intervenção educativa completa (Aula + Grupo de Discussão), demonstrou mudanças favoráveis na compreensão de diferentes conceitos relacionados à farmacogenética e à segurança medicamentosa. Os resultados destacaram a revisão de concepções equivocadas, o reconhecimento da individualização terapêutica e a aplicação de conhecimentos a situações clínicas.
+
+- **Desconstrução do Mito da Bula:** A concordância com a ideia de que seguir a dose padrão recomendada em bula seria suficiente para evitar intoxicações caiu de **88,2%** para **31,0%**. A discordância com essa afirmação incorreta aumentou de **5,9%** para **65,5%**, indicando maior reconhecimento da necessidade de individualizar a terapia medicamentosa.
+- **Reconhecimento do Papel da Enfermagem:** A discordância com a ideia de que a investigação de riscos genéticos seria responsabilidade exclusiva das equipes médica e farmacêutica aumentou de **82,4%** para **86,2%**, reforçando a participação da enfermagem na identificação de riscos e na promoção da segurança do paciente.
+- **Reações Adversas e Alergias:** A discordância com a associação automática entre reações medicamentosas intensas e alergias aumentou de **26,5%** para **58,6%**, demonstrando uma evolução na compreensão dos diferentes mecanismos envolvidos nas reações adversas.
+- **Aplicação Clínica:** Os estudantes apresentaram excelente desempenho nos casos práticos do pós-intervenção: **100%** (**29/29**) identificaram corretamente o risco de toxicidade associado ao metabolismo ultrarrápido da codeína pelo `CYP2D6`, enquanto **93,1%** (**27/29**) reconheceram a necessidade de redução expressiva da dose em pacientes com deficiência de `TPMT`.
+
+<p>
+  <img src="./plots/enfermagem/2026_1/pos/01_mito_bula.png" width="45%" />
+  <img src="./plots/enfermagem/2026_1/pos/04_alergia_ou_metabolismo.png" width="45%" />
+</p>
+<p>
+  <img src="./plots/enfermagem/2026_1/pos/07_pos_caso_codeina.png" width="45%" />
+  <img src="./plots/enfermagem/2026_1/pos/08_pos_caso_tpmt.png" width="45%" />
+</p>
+
+### Enfermagem 2026/2 (`n pré = 22 | n pós = 19; Q3 pós: n = 18`)
+
+Na turma de Enfermagem de 2026/2, a intervenção educativa também foi realizada por meio de Aula Teórica e Grupo de Discussão (GD). Os resultados demonstraram avanços em diferentes aspectos do conhecimento, embora algumas concepções equivocadas tenham permanecido, evidenciando oportunidades para o aprofundamento dos conteúdos.
+
+- **Segurança Medicamentosa:** A concordância com o mito de que a dose padrão da bula seria suficiente para prevenir intoxicações diminuiu de **81,8%** para **52,6%**. Apesar da redução, mais da metade dos participantes ainda concordava com a afirmação incorreta no pós-intervenção, indicando uma lacuna importante.
+- **Prevenção de Reações Adversas:** A discordância com a ideia de que reações adversas graves seriam quase sempre imprevisíveis e inevitáveis aumentou de **68,2%** para **94,7%**, representando uma das mudanças mais expressivas da turma.
+- **Histórico Familiar:** A discordância com a afirmação de que apenas testes de DNA seriam úteis para identificar riscos farmacogenéticos permaneceu praticamente estável, passando de **72,7%** para **72,2%** (**n = 18** válidos no pós). O resultado demonstra a importância de reforçar a utilização complementar do histórico familiar na avaliação clínica.
+- **Aplicação Clínica:** No caso da codeína, **78,9%** (**15/19**) dos estudantes identificaram corretamente o risco de toxicidade associado ao metabolismo ultrarrápido pelo `CYP2D6` (os **21,1%** restantes confundiram com eliminação acelerada sem efeito). Já no caso da deficiência de `TPMT`, o percentual de acertos foi de **100%** (**19/19**), demonstrando excelente reconhecimento da necessidade de individualização terapêutica.
+
+<p>
+  <img src="./plots/enfermagem/2026_2/pos/01_mito_bula.png" width="45%" />
+  <img src="./plots/enfermagem/2026_2/pos/05_azar_ou_genetica.png" width="45%" />
+</p>
+<p>
+  <img src="./plots/enfermagem/2026_2/pos/07_pos_caso_codeina.png" width="45%" />
+  <img src="./plots/enfermagem/2026_2/pos/08_pos_caso_tpmt.png" width="45%" />
+</p>
+
+</details>
 
 ## 🏆 Principais Resultados (Data Insights - Biomedicina 2026/1)
 Na turma de biomedicina, a intervenção foi realizada exclusivamente através de uma **Aula Teórica** sobre farmacogenética, sem a aplicação do Grupo de Discussão (GD) prático. Os dados demonstraram que a base expositiva isolada já possui um impacto estatístico significativo na correção de erros conceituais (Grupo Controle):
